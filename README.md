@@ -2,7 +2,11 @@
 
 ![Atmosphere Weather App project cover](./images/atmosphere-github-cover.svg)
 
-A responsive weather dashboard built with **HTML, CSS and vanilla JavaScript**. Atmosphere combines a translucent, liquid-glass interface with live weather conditions and a distinctive animated weather aura.
+A responsive, API-powered weather experience built with **HTML5, CSS3 and vanilla JavaScript**. Atmosphere presents current conditions in a polished, liquid-glass dashboard, with weather-aware animated visuals, accessible feedback and mobile-friendly layouts.
+
+**[Live App](https://onid89.github.io/Weather-App/)** · **[Portfolio](https://www.dino-webservices.de/)**
+
+> **Portfolio highlight:** REST API integration, asynchronous JavaScript, UI state/error handling, responsive CSS and data-driven visual feedback. The project is a frontend demonstration, not a production-hardened weather service.
 
 ## Features
 
@@ -12,6 +16,14 @@ A responsive weather dashboard built with **HTML, CSS and vanilla JavaScript**. 
 - Temperature, feels-like temperature, humidity, wind, visibility and pressure
 - Responsive layouts, accessible status messaging and reduced-motion support
 - Live conditions powered by [WeatherAPI](https://www.weatherapi.com/)
+
+## Engineering highlights
+
+- **Async data flow:** city search → WeatherAPI request → data parsing → UI update
+- **State and resilience:** loading, validation and error messages presented in the interface
+- **Design system:** custom glassmorphism, animated atmosphere and conditions-driven palettes
+- **Accessibility:** reduced-motion support and semantic status messages
+- **Current scope:** live conditions, not a historical archive or full multi-day forecast engine
 
 ## Run locally
 
